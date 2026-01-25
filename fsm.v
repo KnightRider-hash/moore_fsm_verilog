@@ -24,7 +24,7 @@ module fsm();
 reg D;
  reg Clk,Rst;
  wire O; 
- moore_mach dut(.data(D),.rst(Rst),.clk(Clk),.out(O));
+ moore_fsm dut(.data(D),.rst(Rst),.clk(Clk),.out(O));
  initial begin 
  Clk=0; 
  D=0; Rst=0; 
