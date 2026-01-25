@@ -1,4 +1,4 @@
-## moore_Finite_State_Machine ##
+## Moore_Finite_State_Machine ##
 This project implements a Moore Finite State Machine (FSM) in Verilog HDL for serial sequence detection.
 The output is asserted only in a specific state, ensuring stable Moore-type behavior.
 The design uses a two-process FSM structure and supports overlapping sequences.
